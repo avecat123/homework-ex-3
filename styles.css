@@ -1,0 +1,29 @@
+html {
+    background-color: rgb(249, 189, 208);
+    font-family: "Abril Fatface", serif;
+    color: rgb(119, 39, 63)
+}
+
+.site-id {
+    font-family: "Abril Fatface", serif;
+    font-weight: 500;
+    font-size: 60px;
+    line-height: 0.8;
+    color: rgb(115, 94, 153);
+}
+
+.page-name {
+    font-family: "SN Pro", sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+}
+
+.section-heading {
+    font-family: "SN Pro", sans-serif;
+    font-weight: 900;
+    font-size: 20px;
+}
+
+.course-contact {
+    text-align: right;
+}
